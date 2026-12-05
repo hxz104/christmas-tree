@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#06152E" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="AURORA CHRISTMAS — 打开冰川蓝魔法礼盒，见证一场极光线条圣诞树的诞生。"
+    />
+    <title>AURORA CHRISTMAS · The Magic of Christmas</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage" aria-label="Aurora Christmas 3D experience"></div>
+      <div class="edge-vignette" aria-hidden="true"></div>
+
+      <div class="brand" id="brand" aria-hidden="true">
+        <span class="brand__line"></span>
+        <h1 class="brand__title">AURORA CHRISTMAS</h1>
+        <p class="brand__sub">The Magic of Christmas</p>
+        <span class="brand__line"></span>
+      </div>
+
+      <button class="sound" id="soundToggle" type="button" aria-label="音乐开关" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="sound__wave" d="M4 9v6h3l4 3.5V5.5L7 9H4z" />
+          <path class="sound__arc" d="M15.4 8.6a4.6 4.6 0 0 1 0 6.8" />
+          <path class="sound__arc2" d="M17.9 6.1a8 8 0 0 1 0 11.8" />
+          <path class="sound__slash" d="M5 19 19 5" />
+        </svg>
+      </button>
+
+      <div class="hint" id="hint">
+        <span class="hint__dot"></span>
+        <span class="hint__text">轻触开启</span>
+      </div>
+
+      <div class="loader" id="loader">
+        <div class="loader__inner">
+          <p class="loader__label">AURORA CHRISTMAS</p>
+          <div class="loader__bar"><i id="loaderBar"></i></div>
+        </div>
+      </div>
+
+      <div class="fallback" id="fallback" hidden>
+        <p>当前浏览器无法运行 WebGL。<br />请使用最新版 Chrome / Safari 打开。</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
